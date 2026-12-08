@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@theme {
+    --color-hoofd: #3026C1;
+    --color-accent: #6756F8;
+    --color-donker: #372E40;
+    --color-vlak: #F3F1FF;
+    --color-vlak-donker: #E5E1FF;
+}

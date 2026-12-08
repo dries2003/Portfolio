@@ -1,184 +1,223 @@
 <!DOCTYPE html>
 <html lang="nl-BE">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | Portfolio Dries</title>
-    <meta name="description" content="Ontdek mijn portfolio als student systeem- en netwerkbeheer. Bekijk mijn projecten, vaardigheden en contactgegevens.">
+    <meta name="description"
+        content="Portfolio van Dries Van Eynde, student systeem- en netwerkbeheer. Bekijk mijn projecten en vaardigheden.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+    <script defer src="js/menu.js"></script>
 </head>
+
 <body>
     <div class="max-w-7xl mx-auto px-4">
-    <header class="flex flex-wrap items-center justify-between gap-4 py-4">
-    <img src="images/logo.png" alt="Mijn logo" width="80" height="80">
-<input type="checkbox" id="menu-knop" class="peer sr-only">
+        <header class="flex flex-wrap items-center justify-between gap-4 py-4">
+            <img src="images/logo.png" alt="Mijn logo" width="80" height="80">
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
 
-<label for="menu-knop"
-       class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
-    <span class="block h-0.5 w-6 bg-[#3026C1] mb-1"></span>
-    <span class="block h-0.5 w-6 bg-[#3026C1] mb-1"></span>
-    <span class="block h-0.5 w-6 bg-[#3026C1]"></span>
-    <span class="sr-only">Open navigatiemenu</span>
-</label>
+            <label for="menu-knop"
+                class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14" fill="none" stroke="currentColor"
+                    stroke-width="2" class="h-3.5 w-6 text-hoofd" aria-hidden="true">
+                    <path d="M0 1h24M0 7h24M0 13h24" />
+                </svg>
+                <span class="sr-only">Open navigatiemenu</span>
+            </label>
 
-    <nav aria-label="Hoofdmenu"
-     class="hidden w-full peer-checked:block md:block md:w-auto max-md:ml-auto max-md:max-w-64 max-md:rounded-lg max-md:border max-md:border-gray-200 max-md:bg-white max-md:p-3 max-md:shadow-lg">
-        <ul class="flex flex-col text-right md:flex-row md:gap-2">
-            <li>
-                <a href="index.html"
-                   aria-current="page"
-                   class="block px-3 py-2 rounded-lg text-[#372E40] hover:bg-[#6756F8] hover:text-white">
-                    Home
-                </a>
-            </li>
-            <li>
-                <a href="portfolio.html"
-                   class="block px-3 py-2 rounded-lg text-[#372E40] hover:bg-[#6756F8] hover:text-white">
-                    Portfolio
-                </a>
-            </li>
-            <li>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul
+                    class="flex flex-col text-right ml-auto max-w-64 rounded-lg border border-gray-200 bg-vlak p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+                    <li>
+                        <a href="index.html" aria-current="page"
+                            class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            Home
+                        </a>
+                    </li>
+                    <li class="group relative">
+                        <a href="portfolio.html"
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            Portfolio
+                        </a>
+                        <ul
+                            class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 bg-white p-2 text-left shadow group-hover:block group-focus-within:block">
+                            <li><a href="webwiz.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">WebWiz</a>
+                            </li>
+                            <li><a href="reanimation-game.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Reanimatie
+                                    spel</a></li>
+                            <li><a href="vr-game.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">VR
+                                    Horror Game</a></li>
+                            <li><a href="project4.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
+                                    4</a></li>
+                            <li><a href="project5.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
+                                    5</a></li>
+                            <li><a href="project6.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
+                                    6</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="contact.html"
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <main class="md:col-span-2">
+                <section>
+                    <h1 class="text-2xl font-bold mb-4 text-gray-800">
+                        Dries Van Eynde - Systeem- en Netwerkbeheer
+                    </h1>
+
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        Mijn naam is Dries en ik studeer Graduaat Systeem- en Netwerkbeheer
+                        aan AP Hogeschool Antwerpen. Mijn interesse in IT en technologie is
+                        doorheen de jaren steeds verder gegroeid.
+                    </p>
+
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        Na mijn eerdere studies in Creative Media and Game Technologies
+                        heb ik besloten om mij verder te verdiepen in de technische kant
+                        van IT. Vooral de werking van computers en de technologie achter
+                        netwerken spreken mij aan.
+                    </p>
+
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        Ik ben vooral geïnteresseerd in computers, hardware, netwerken en servers.
+                        Ik vind het boeiend om te ontdekken hoe verschillende systemen samenwerken
+                        en hoe technische problemen opgelost kunnen worden.
+                    </p>
+
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        In mijn vrije tijd ben ik graag bezig met technologie en computers.
+                        Daarnaast hou ik van sport, waaronder voetbal en kickboksen.
+                        Ik vind het belangrijk om mezelf te blijven uitdagen en nieuwe dingen bij te leren.
+                    </p>
+
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        Tijdens mijn opleiding wil ik mijn technische kennis verder uitbreiden
+                        en zoveel mogelijk praktijkervaring opdoen. Vooral de praktische labo's
+                        geven mij de kans om de theorie toe te passen en nieuwe vaardigheden te ontwikkelen.
+                        Op langere termijn wil ik mij graag verder verdiepen in Cybersecurity
+                        en mijn weg vinden binnen de IT-sector.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold mb-4">Recente projecten</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+
+                        <article
+                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm overflow-hidden">
+                            <a href="webwiz.html" class="block">
+                                <img src="images/Webwiz.png" alt="Afbeelding project 1" width="200" height="120"
+                                    class="w-full aspect-video object-cover">
+                                <div class="p-4">
+                                    <h3 class="font-bold text-gray-800 mb-2">WebWiz</h3>
+                                    <p>Uitwerking van een bekabelingsplan en patchplan voor een netwerk.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article
+                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm overflow-hidden">
+                            <a href="reanimation-game.html" class="block">
+                                <img src="images/Ambulance-model.png" alt="Afbeelding project 2" width="200"
+                                    height="120" class="w-full aspect-video object-cover">
+                                <div class="p-4">
+                                    <h3 class="font-bold text-gray-800 mb-2">Reanimatie spel</h3>
+                                    <p>Ontwikkeling van een eigen game en creatie van een 3D-model van een ambulance.
+                                    </p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article
+                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm overflow-hidden">
+                            <a href="webwiz.html" class="block">
+                                <img src="images/Horror-vr-game.jpeg" alt="Afbeelding project 3" width="200"
+                                    height="120" class="w-full aspect-video object-cover">
+                                <div class="p-4">
+                                    <h3 class="font-bold text-gray-800 mb-2">VR Horror Game</h3>
+                                    <p>Ontwikkeling van een horrorervaring in virtual reality (VR), ontworpen voor
+                                        gebruik
+                                        met een VR-headset.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                </section>
+
+            </main>
+            <aside>
+                <div class="size-40 rounded-full overflow-hidden mx-auto mb-4">
+                    <img src="images/driesfoto.jpeg" alt="Profielfoto" class="w-full h-64 object-cover -mt-8">
+                </div>
+
+                <h2 class="text-xl font-bold mb-4 text-gray-800">
+                    Dries Van Eynde
+                </h2>
+
+                <h3 class="font-bold mb-2 text-gray-800">
+                    Informatie over mij
+                </h3>
+
+                <p class="text-gray-800 leading-relaxed mb-4">
+                    Ik ben student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen met een grote interesse in
+                    computers, netwerken en servers. Ik hou ervan om technische problemen op te lossen en mijn kennis
+                    binnen de IT-sector verder uit te breiden. Op termijn wil ik me verder specialiseren in
+                    cybersecurity en aan de slag gaan als cybersecurityprofessional.
+                </p>
+
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                        HTML & CSS
+                    </span>
+
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                        Netwerken
+                    </span>
+
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                        Windows Server
+                    </span>
+
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                        Linux
+                    </span>
+
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                        Hardware
+                    </span>
+
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                        Blender
+                    </span>
+                </div>
                 <a href="contact.html"
-                   class="block px-3 py-2 rounded-lg text-[#372E40] hover:bg-[#6756F8] hover:text-white">
-                    Contact
+                    class="inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-donker hover:bg-accent hover:text-white">
+                    Contacteer mij
                 </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<main class="md:col-span-2">
-    <section>
-    <h1 class="text-2xl font-bold mb-4 text-gray-800">
-        Dries Van Eynde - Systeem- en Netwerkbeheer
-    </h1>
+            </aside>
 
-    <p class="text-gray-800 leading-relaxed mb-4">
-        Mijn naam is Dries en ik studeer Graduaat Systeem- en Netwerkbeheer
-        aan AP Hogeschool Antwerpen. Mijn interesse in IT en technologie is
-        doorheen de jaren steeds verder gegroeid.
-    </p>
-
-    <p class="text-gray-800 leading-relaxed mb-4">
-        Na mijn eerdere studies in Creative Media and Game Technologies
-        heb ik besloten om mij verder te verdiepen in de technische kant
-        van IT. Vooral de werking van computers en de technologie achter
-        netwerken spreken mij aan.
-    </p>
-
-    <p class="text-gray-800 leading-relaxed mb-4">
-        Ik ben vooral geïnteresseerd in computers, hardware, netwerken en servers.
-        Ik vind het boeiend om te ontdekken hoe verschillende systemen samenwerken
-        en hoe technische problemen opgelost kunnen worden.
-    </p>
-
-    <p class="text-gray-800 leading-relaxed mb-4">
-        In mijn vrije tijd ben ik graag bezig met technologie en computers.
-        Daarnaast hou ik van sport, waaronder voetbal en kickboksen.
-        Ik vind het belangrijk om mezelf te blijven uitdagen en nieuwe dingen bij te leren.
-    </p>
-
-    <p class="text-gray-800 leading-relaxed mb-4">
-        Tijdens mijn opleiding wil ik mijn technische kennis verder uitbreiden
-        en zoveel mogelijk praktijkervaring opdoen. Vooral de praktische labo's
-        geven mij de kans om de theorie toe te passen en nieuwe vaardigheden te ontwikkelen.
-        Op langere termijn wil ik mij graag verder verdiepen in Cybersecurity
-        en mijn weg vinden binnen de IT-sector.
-    </p>
-</section>
-
-    <section>
-        <h2 class="text-xl font-bold mb-4">Recente projecten</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-
-<article class="flex flex-row sm:flex-col bg-[#F3F1FF] border border-gray-200 rounded-lg shadow-sm overflow-hidden">
-    <a href="webwiz.html" class="block">
-        <img src="images/Webwiz.png" alt="Afbeelding project 1" width="200" height="120" class="w-full aspect-video object-cover">
-        <div class="p-4">
-            <h3 class="font-bold text-gray-800 mb-2">WebWiz</h3>
-            <p>Uitwerking van een bekabelingsplan en patchplan voor een netwerk.</p>
         </div>
-    </a>
-</article>
 
-        <article class="flex flex-row sm:flex-col bg-[#F3F1FF] border border-gray-200 rounded-lg shadow-sm overflow-hidden">
-            <img src="images/Ambulance-model.png" alt="Afbeelding project 2" width="200" height="120" class="w-full aspect-video object-cover">
-            <div class="p-4">
-            <h3 class="font-bold text-gray-800 mb-2">Reanimatie spel</h3>
-            <p>Ontwikkeling van een eigen game en creatie van een 3D-model van een ambulance.</p>
-            </div>
-        </article>
-
-        <article class="flex flex-row sm:flex-col bg-[#F3F1FF] border border-gray-200 rounded-lg shadow-sm overflow-hidden">
-            <img src="images/Horror-vr-game.jpeg" alt="Afbeelding project 3" width="200" height="120" class="w-full aspect-video object-cover">
-            <div class="p-4">
-            <h3 class="font-bold text-gray-800 mb-2">VR Horror Game</h3>
-            <p>Ontwikkeling van een horrorervaring in virtual reality (VR), ontworpen voor gebruik met een VR-headset.</p>
-            </div>
-        </article>
-        </div>
-    </section>
-
-</main>
-<aside>
-    <div class="size-40 rounded-full overflow-hidden mx-auto mb-4">
-    <img
-        src="images/driesfoto.jpeg"
-        alt="Profielfoto"
-        class="w-full h-64 object-cover -mt-8"
-    >
-</div>
-
-<h2 class="text-xl font-bold mb-4 text-gray-800">
-    Dries Van Eynde
-</h2>
-
-<h3 class="font-bold mb-2 text-gray-800">
-    Informatie over mij
-</h3>
-
-<p class="text-gray-800 leading-relaxed mb-4">
-    Ik ben student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen met een grote interesse in computers, netwerken en servers. Ik hou ervan om technische problemen op te lossen en mijn kennis binnen de IT-sector verder uit te breiden. Op termijn wil ik me verder specialiseren in cybersecurity en aan de slag gaan als cybersecurityprofessional.
-</p>
-
-<div class="flex flex-wrap gap-2 mb-4">
-    <span class="border border-[#3026C1] rounded-lg p-4 text-base font-semibold text-[#3026C1]">
-        HTML & CSS
-    </span>
-
-    <span class="border border-[#3026C1] rounded-lg p-4 text-base font-semibold text-[#3026C1]">
-        Netwerken
-    </span>
-
-    <span class="border border-[#3026C1] rounded-lg p-4 text-base font-semibold text-[#3026C1]">
-        Windows Server
-    </span>
-
-    <span class="border border-[#3026C1] rounded-lg p-4 text-base font-semibold text-[#3026C1]">
-        Linux
-    </span>
-
-    <span class="border border-[#3026C1] rounded-lg p-4 text-base font-semibold text-[#3026C1]">
-        Hardware
-    </span>
-
-    <span class="border border-[#3026C1] rounded-lg p-4 text-base font-semibold text-[#3026C1]">
-        Blender
-    </span>
-</div>
-    <a href="contact.html"
-   class="inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-[#372E40] hover:bg-[#6756F8] hover:text-white">
-    Contacteer mij
-</a>
-</aside>
-
-</div>
-
-<footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 py-4">
-    <p>© 2026 Dries Van Eynde</p>
-    <a href="contact.html">dries.vaneynde@student.ap.be</a>
-</footer>
-</div>
+        <footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 py-4">
+            <p>&copy; <span data-jaar>2026</span> Dries Van Eynde</p>
+            <a href="contact.html">dries.vaneynde@student.ap.be</a>
+        </footer>
+    </div>
 </body>
+
 </html>

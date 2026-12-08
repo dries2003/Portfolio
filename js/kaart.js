@@ -14,7 +14,8 @@ const logo = L.icon({
 
 L.marker([51.2515, 4.5020], {
     icon: logo,
-    title: "Mijn locatie"
+    alt: "Mijn locatie",
+    title: "Mijn locatie" 
 })
     .addTo(kaart)
     .bindPopup("Schoten, Antwerpen")
