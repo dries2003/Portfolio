@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.2515, 4.5020], 14);
+const kaart = L.map("kaart").setView([51.2515, 4.5020], 10);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
@@ -14,8 +14,8 @@ const logo = L.icon({
 
 L.marker([51.2515, 4.5020], {
     icon: logo,
-    alt: "Mijn locatie",
-    title: "Mijn locatie" 
+    alt: "Logo van Dries op de kaart, in Schoten",
+    title: "Schoten, Antwerpen" 
 })
     .addTo(kaart)
     .bindPopup("Schoten, Antwerpen")

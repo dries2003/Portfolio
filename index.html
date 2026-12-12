@@ -13,10 +13,10 @@
     <script defer src="js/menu.js"></script>
 </head>
 
-<body>
+<body><a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
     <div class="max-w-7xl mx-auto px-4">
         <header class="flex flex-wrap items-center justify-between gap-4 py-4">
-            <img src="images/logo.png" alt="Mijn logo" width="80" height="80">
+            <img src="images/logo.webp" alt="Mijn logo" width="80" height="80">
             <input type="checkbox" id="menu-knop" class="peer sr-only">
 
             <label for="menu-knop"
@@ -33,40 +33,34 @@
                     class="flex flex-col text-right ml-auto max-w-64 rounded-lg border border-gray-200 bg-vlak p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
                     <li>
                         <a href="index.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Home
                         </a>
                     </li>
                     <li class="group relative">
                         <a href="portfolio.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Portfolio
                         </a>
                         <ul
                             class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 bg-white p-2 text-left shadow group-hover:block group-focus-within:block">
-                            <li><a href="webwiz.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">WebWiz</a>
-                            </li>
-                            <li><a href="reanimation-game.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Reanimatie
-                                    spel</a></li>
                             <li><a href="vr-game.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">VR
-                                    Horror Game</a></li>
-                            <li><a href="project4.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
-                                    4</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Escape the House</a></li>
+                            <li><a href="reanimation-game.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Save a Life</a></li>
+                            <li><a href="webwiz.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">WebWiz</a></li>
+                            <li><a href="clean-the-island.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Clean the Island</a></li>
                             <li><a href="project5.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
-                                    5</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
                             <li><a href="project6.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
-                                    6</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
                         </ul>
                     </li>
                     <li>
                         <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Contact
                         </a>
                     </li>
@@ -74,7 +68,7 @@
             </nav>
         </header>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <main class="md:col-span-2">
+            <main id="inhoud" class="md:col-span-2">
                 <section>
                     <h1 class="text-2xl font-bold mb-4 text-gray-800">
                         Dries Van Eynde - Systeem- en Netwerkbeheer
@@ -115,28 +109,30 @@
                 </section>
 
                 <section>
-                    <h2 class="text-xl font-bold mb-4">Recente projecten</h2>
+                    <h2 class="text-xl font-bold mb-4 text-gray-800">Recente projecten</h2>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 
                         <article
-                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm overflow-hidden">
-                            <a href="webwiz.html" class="block">
-                                <img src="images/Webwiz.png" alt="Afbeelding project 1" width="200" height="120"
-                                    class="w-full aspect-video object-cover">
+                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm">
+                            <a href="vr-game.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                <img src="images/in-game-vr-game.webp" alt="Twee VR-handen boven een tafel in een donkere kamer" width="200"
+                                    height="120" class="w-full aspect-video object-cover">
                                 <div class="p-4">
-                                    <h3 class="font-bold text-gray-800 mb-2">WebWiz</h3>
-                                    <p>Uitwerking van een bekabelingsplan en patchplan voor een netwerk.</p>
+                                    <h3 class="font-bold text-gray-800 mb-2">Escape the House</h3>
+                                    <p>Ontwikkeling van een horrorervaring in virtual reality (VR), ontworpen voor
+                                        gebruik
+                                        met een VR-headset.</p>
                                 </div>
                             </a>
                         </article>
 
                         <article
-                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm overflow-hidden">
-                            <a href="reanimation-game.html" class="block">
-                                <img src="images/Ambulance-model.png" alt="Afbeelding project 2" width="200"
+                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm">
+                            <a href="reanimation-game.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                <img src="images/ambulance-model.webp" alt="Ambulancemodel voor het reanimatiespel" width="200"
                                     height="120" class="w-full aspect-video object-cover">
                                 <div class="p-4">
-                                    <h3 class="font-bold text-gray-800 mb-2">Reanimatie spel</h3>
+                                    <h3 class="font-bold text-gray-800 mb-2">Save a Life</h3>
                                     <p>Ontwikkeling van een eigen game en creatie van een 3D-model van een ambulance.
                                     </p>
                                 </div>
@@ -144,15 +140,13 @@
                         </article>
 
                         <article
-                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm overflow-hidden">
-                            <a href="webwiz.html" class="block">
-                                <img src="images/Horror-vr-game.jpeg" alt="Afbeelding project 3" width="200"
-                                    height="120" class="w-full aspect-video object-cover">
+                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm">
+                            <a href="webwiz.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                <img src="images/webwiz.webp" alt="Bekabelingsplan van WebWiz" width="200" height="120"
+                                    class="w-full aspect-video object-cover">
                                 <div class="p-4">
-                                    <h3 class="font-bold text-gray-800 mb-2">VR Horror Game</h3>
-                                    <p>Ontwikkeling van een horrorervaring in virtual reality (VR), ontworpen voor
-                                        gebruik
-                                        met een VR-headset.</p>
+                                    <h3 class="font-bold text-gray-800 mb-2">WebWiz</h3>
+                                    <p>Uitwerking van een bekabelingsplan en patchplan voor een netwerk.</p>
                                 </div>
                             </a>
                         </article>
@@ -161,9 +155,8 @@
 
             </main>
             <aside>
-                <div class="size-40 rounded-full overflow-hidden mx-auto mb-4">
-                    <img src="images/driesfoto.jpeg" alt="Profielfoto" class="w-full h-64 object-cover -mt-8">
-                </div>
+                <img src="images/foto-dries.webp" alt="Profielfoto van Dries Van Eynde" width="600" height="800"
+    class="size-40 rounded-full border-4 border-hoofd object-cover mx-auto mb-4">
 
                 <h2 class="text-xl font-bold mb-4 text-gray-800">
                     Dries Van Eynde
@@ -182,7 +175,7 @@
 
                 <div class="flex flex-wrap gap-2 mb-4">
                     <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
-                        HTML & CSS
+                        HTML &amp; CSS
                     </span>
 
                     <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
@@ -204,18 +197,20 @@
                     <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
                         Blender
                     </span>
+                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+        Unity
+    </span>
                 </div>
                 <a href="contact.html"
-                    class="inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-donker hover:bg-accent hover:text-white">
+                    class="inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-donker hover:bg-accent hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                     Contacteer mij
                 </a>
             </aside>
 
         </div>
 
-        <footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 py-4">
+        <footer class="py-4">
             <p>&copy; <span data-jaar>2026</span> Dries Van Eynde</p>
-            <a href="contact.html">dries.vaneynde@student.ap.be</a>
         </footer>
     </div>
 </body>

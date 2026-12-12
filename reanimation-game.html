@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reanimatie spel | Dries</title>
-    <meta name="description" content="Een educatief spel over reanimeren, met een eigen 3D-model van een ambulance.">
+    <title>Save a Life | Dries</title>
+    <meta name="description" content="Save a Life is een VR-spel waarin je als dokter een voetballer reanimeert.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/slideshow.js"></script>
@@ -13,10 +13,16 @@
     <script defer src="js/menu.js"></script>
 </head>
 
-<body>
+<body><a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
     <div class="max-w-7xl mx-auto px-4">
         <header class="flex flex-wrap items-center justify-between gap-4 py-4">
-            <img src="images/logo.png" alt="Mijn logo" width="80" height="80">
+            <div class="flex items-center gap-4">
+                <img src="images/logo.webp" alt="Mijn logo" width="80" height="80">
+                <a href="portfolio.html"
+                    class="inline-flex items-center rounded-lg bg-accent px-4 py-2 font-bold text-white hover:bg-hoofd focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    Terug <span class="sr-only">naar het portfolio</span>
+                </a>
+            </div>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
 
             <label for="menu-knop"
@@ -33,40 +39,34 @@
                     class="flex flex-col text-right ml-auto max-w-64 rounded-lg border border-gray-200 bg-vlak p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
                     <li>
                         <a href="index.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Home
                         </a>
                     </li>
                     <li class="group relative">
                         <a href="portfolio.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Portfolio
                         </a>
                         <ul
                             class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 bg-white p-2 text-left shadow group-hover:block group-focus-within:block">
-                            <li><a href="webwiz.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">WebWiz</a>
-                            </li>
-                            <li><a href="reanimation-game.html" aria-current="page"
-                                    class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Reanimatie
-                                    spel</a></li>
                             <li><a href="vr-game.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">VR
-                                    Horror Game</a></li>
-                            <li><a href="project4.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
-                                    4</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Escape the House</a></li>
+                            <li><a href="reanimation-game.html" aria-current="page"
+                                    class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Save a Life</a></li>
+                            <li><a href="webwiz.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">WebWiz</a></li>
+                            <li><a href="clean-the-island.html"
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Clean the Island</a></li>
                             <li><a href="project5.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
-                                    5</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
                             <li><a href="project6.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">Project
-                                    6</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
                         </ul>
                     </li>
                     <li>
                         <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white">
+                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Contact
                         </a>
                     </li>
@@ -75,85 +75,97 @@
 
         </header>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <main class="md:col-span-2">
+           <main id="inhoud" class="md:col-span-2">
 
                 <section>
-                    <h2 class="text-2xl font-bold mb-4 text-gray-800">
-                        Reanimatie spel
-                    </h2>
+                    <h1 class="text-2xl font-bold mb-4 text-gray-800">
+                        Save a Life 
+                    </h1>
 
                     <section aria-labelledby="slideshow-titel" class="mt-6">
                         <h2 id="slideshow-titel" class="text-xl font-bold text-gray-800">
-                            Hier zijn er paar fotos van het reanimatie spel
+                            Beelden uit Save a Life
                         </h2>
 
                         <div id="slideshow"
                             class="mt-4 flex w-full overflow-x-auto snap-x snap-mandatory scroll-smooth motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                            tabindex="0" role="region" aria-label="Webwiz servers en bekabeling">
+                            tabindex="0" role="region" aria-label="Foto's van het spel">
 
                             <figure id="dia-1" class="w-full shrink-0 snap-center">
-                                <img src="images/Ambulance-model.png" alt="Opstelling servers" width="1200" height="675"
+                                <img src="images/ambulance-model.webp" alt="3D-model van een ambulance in Blender" width="1200" height="675"
                                     class="aspect-video w-full object-cover">
 
                                 <figcaption class="p-3 text-sm text-gray-700">
-                                    Dia 1 van 3: Ambulance 3d model voor de game
+                                    Dia 1 van 3: 3D-model van de ambulance
                                 </figcaption>
                             </figure>
 
                             <figure id="dia-2" class="w-full shrink-0 snap-center">
-                                <img src="images/placeholder.png" alt="Overzicht kantoor netwerk" width="1200"
+                                <img src="images/save-a-life-reanimatie.webp" alt="Illustratie: twee VR-handen plaatsen een elektrode op een oefenpop in het gras, naast een AED-toestel" width="1200"
                                     height="675" class="aspect-video w-full object-cover" loading="lazy">
 
                                 <figcaption class="p-3 text-sm text-gray-700">
-                                    Dia 2 van 3: Foto van het spel zelf
+                                    Dia 2 van 3: Illustratie van de reanimatie in het spel
                                 </figcaption>
                             </figure>
 
                             <figure id="dia-3" class="w-full shrink-0 snap-center">
-                                <img src="images/placeholder.png" alt="Systeem status" width="1200" height="675"
+                                <img src="images/save-a-life.webp" alt="Studenten aan het werk voor het spel met een PICO VR-headset" width="1200" height="675"
                                     class="aspect-video w-full object-cover" loading="lazy">
 
                                 <figcaption class="p-3 text-sm text-gray-700">
-                                    Dia 3 van 3: Foto van game
+                                    Dia 3 van 3: Groep aan het werk met PICO VR-headset
                                 </figcaption>
                             </figure>
                         </div>
 
                         <div class="mt-3 flex justify-center gap-2">
                             <button type="button" data-richting="-1"
-                                class="rounded-lg bg-gray-200 px-4 py-2 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-not-allowed disabled:bg-gray-300 disabled:text-gray-600">
-                                Vorige
-                            </button>
+    class="rounded-lg border border-hoofd bg-white px-4 py-2 text-hoofd hover:bg-hoofd hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-not-allowed disabled:border-gray-300 disabled:bg-gray-300 disabled:text-gray-600">
+    Vorige
+</button>
 
-                            <button type="button" data-richting="1"
-                                class="rounded-lg bg-gray-200 px-4 py-2 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-not-allowed disabled:bg-gray-300 disabled:text-gray-600">
-                                Volgende
-                            </button>
+<button type="button" data-richting="1"
+    class="rounded-lg border border-hoofd bg-white px-4 py-2 text-hoofd hover:bg-hoofd hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-not-allowed disabled:border-gray-300 disabled:bg-gray-300 disabled:text-gray-600">
+    Volgende
+</button>
                         </div>
                     </section>
 
-                    <p class="text-gray-800 leading-relaxed mb-6 mt-6">
+                    <h2 class="text-xl font-bold mb-4 mt-6 text-gray-800">Elke seconde telt</h2>
 
-                        Voor een vorige opleiding heb ik een interactieve game ontwikkeld rond het reanimeren van een
-                        persoon. Het doel van dit project was om spelers op een eenvoudige en interactieve manier te
-                        leren hoe ze moeten handelen in een noodsituatie waarbij iemand gereanimeerd moet worden.
-
-                        Tijdens dit project heb ik meegewerkt aan de opbouw, vormgeving en functionaliteit van de game.
-                        Hierbij was het belangrijk om de verschillende stappen van een reanimatie op een duidelijke
-                        manier weer te geven en de speler actief bij het leerproces te betrekken. Door middel van
-                        interactieve elementen kon de speler zelf keuzes maken en ontdekken welke handelingen nodig
-                        zijn.
-
-                        Met dit project heb ik ervaring opgedaan met het ontwikkelen van een educatieve game en het
-                        combineren van leren en interactie. Het was een leuke manier om mijn technische en creatieve
-                        vaardigheden in de praktijk toe te passen.
+                    <p class="leading-relaxed mt-6 mb-4">
+                        Een voetballer zakt plots in elkaar op het veld. De ambulance komt aangereden
+                        en jij stapt uit als dokter. Vanaf nu hangt zijn leven van jou af.
                     </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
+                            <h3 class="font-bold text-gray-800 mb-2">1. Kom ter plaatse</h3>
+                            <p class="text-gray-700">Je komt met de ambulance aan op het voetbalveld, waar de speler roerloos ligt.</p>
+                        </article>
+
+                        <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
+                            <h3 class="font-bold text-gray-800 mb-2">2. Plaats de elektroden</h3>
+                            <p class="text-gray-700">Leg de juiste onderdelen op de juiste plek op zijn borstkast.</p>
+                        </article>
+
+                        <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
+                            <h3 class="font-bold text-gray-800 mb-2">3. Geef hartmassage</h3>
+                            <p class="text-gray-700">Duw met je eigen handen op zijn borst, in Virtual Reality.</p>
+                        </article>
+
+                        <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
+                            <h3 class="font-bold text-gray-800 mb-2">4. Volg de toestellen</h3>
+                            <p class="text-gray-700">Op de machines zie je of de reanimatie aanslaat.</p>
+                        </article>
+                    </div>
                 </section>
 
             </main>
             <aside>
                 <h2 class="text-xl font-bold mb-4 text-gray-800">
-                    Projectinformatie
+                    Informatie
                 </h2>
 
                 <div class="mb-6">
@@ -162,36 +174,37 @@
                 </div>
 
                 <div class="mb-6">
-                    <h3 class="font-bold mb-2 text-gray-800">Type project</h3>
+                    <h3 class="font-bold mb-2 text-gray-800">Project</h3>
                     <p class="text-gray-700">
-                        Game development
+                        Reanimatiespel in Virtual Reality
                     </p>
                 </div>
 
                 <div class="mb-6">
-                    <h3 class="font-bold mb-2 text-gray-800">Mijn rol</h3>
+                    <h3 class="font-bold mb-2 text-gray-800">Functie</h3>
                     <p class="text-gray-700">
-                        Game Development, Blender, Sound Design, UI Design
+                        Game developer, 3D-modellen en geluid
                     </p>
                 </div>
 
                 <div class="mb-6">
                     <h3 class="font-bold mb-2 text-gray-800">
-                        Gebruikte technologieën
+                        Technologieën
                     </h3>
 
                     <ul class="list-disc pl-5 text-gray-700 space-y-2">
                         <li>Blender</li>
-                        <li>FL studio</li>
+                        <li>FL Studio</li>
+                        <li>Unity</li>
+                        <li>PICO VR-headset</li>
                     </ul>
                 </div>
             </aside>
 
         </div>
 
-        <footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 py-4">
+        <footer class="py-4">
             <p>&copy; <span data-jaar>2026</span> Dries Van Eynde</p>
-            <a href="contact.html">dries.vaneynde@student.ap.be</a>
         </footer>
     </div>
 </body>
