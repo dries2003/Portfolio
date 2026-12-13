@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dries-vaneynde.netlify.app/sitemap.xml
