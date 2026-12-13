@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Escape the House",
+        "samenvatting": "Een horrorspel in Virtual Reality: ontsnap uit het huis voor de tijd om is.",
+        "afbeelding": "images/in-game-vr-game.webp",
+        "alt": "Twee VR-handen boven een tafel in een donkere kamer",
+        "link": "vr-game.html"
+    },
+    {
+        "titel": "Save a Life",
+        "samenvatting": "Een VR-spel waarin je als dokter een voetballer reanimeert.",
+        "afbeelding": "images/ambulance-model.webp",
+        "alt": "3D-model van een ambulance in Blender",
+        "link": "reanimation-game.html"
+    },
+    {
+        "titel": "WebWiz",
+        "samenvatting": "Uitwerking van een bekabelingsplan en patchplan voor een netwerk.",
+        "afbeelding": "images/webwiz.webp",
+        "alt": "Bekabelingsplan van WebWiz",
+        "link": "webwiz.html"
+    },
+    {
+        "titel": "Clean the Island",
+        "samenvatting": "Een spel over plasticvervuiling: ruim het eiland op voor het te laat is.",
+        "afbeelding": "images/ingame-taking-bottle.webp",
+        "alt": "De speler raapt een plastic fles op van het strand",
+        "link": "clean-the-island.html"
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/placeholder.webp",
+        "alt": "Grijs vlak als voorlopige afbeelding",
+        "link": "project5.html"
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/placeholder.webp",
+        "alt": "Grijs vlak als voorlopige afbeelding",
+        "link": "project6.html"
+    }
+]

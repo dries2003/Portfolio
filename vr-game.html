@@ -9,27 +9,33 @@
         content="Een horrorspel in Virtual Reality waarin je uit de kamers van een donker huis moet ontsnappen.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#3026C1" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#372E40" media="(prefers-color-scheme: dark)">
     <script defer src="js/slideshow.js"></script>
     <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 
-<body><a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
+<body class="bg-pagina text-donker dark:text-gray-100 dark:bg-gray-900"><a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
     <div class="max-w-7xl mx-auto px-4">
         <header class="flex flex-wrap items-center justify-between gap-4 py-4">
             <div class="flex items-center gap-4">
-                <img src="images/logo.webp" alt="Mijn logo" width="80" height="80">
+                <a href="index.html" class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"><img src="images/logo.webp" alt="Mijn logo" width="80" height="80" class="rounded-lg dark:bg-vlak-donker"></a>
                 <a href="portfolio.html"
-                    class="inline-flex items-center rounded-lg bg-accent px-4 py-2 font-bold text-white hover:bg-hoofd focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    class="inline-flex items-center rounded-lg bg-accent px-4 py-2 font-bold text-white hover:bg-hoofd focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                     Terug <span class="sr-only">naar het portfolio</span>
                 </a>
             </div>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
 
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
+                class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-700 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14" fill="none" stroke="currentColor"
-                    stroke-width="2" class="h-3.5 w-6 text-hoofd" aria-hidden="true">
+                    stroke-width="2" class="h-3.5 w-6 text-hoofd dark:text-blue-300" aria-hidden="true">
                     <path d="M0 1h24M0 7h24M0 13h24" />
                 </svg>
                 <span class="sr-only">Open navigatiemenu</span>
@@ -37,37 +43,43 @@
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul
-                    class="flex flex-col text-right ml-auto max-w-64 rounded-lg border border-gray-200 bg-vlak p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+                    class="flex flex-col text-right ml-auto w-64 rounded-lg border border-gray-200 dark:border-gray-700 bg-vlak dark:bg-gray-800 p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:w-auto md:rounded-none md:border-0 md:bg-transparent dark:md:bg-transparent md:p-0 md:shadow-none">
+                    <li>
+                        <button type="button" id="modus-knop"
+                            class="px-3 py-2 rounded-lg border border-gray-300 dark:border-gray-700 text-donker dark:text-gray-100 cursor-pointer hover:bg-accent hover:text-white dark:hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                            Donkere modus
+                        </button>
+                    </li>
                     <li>
                         <a href="index.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                             Home
                         </a>
                     </li>
                     <li class="group relative">
                         <a href="portfolio.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                             Portfolio
                         </a>
                         <ul
-                            class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 bg-white p-2 text-left shadow group-hover:block group-focus-within:block">
+                            class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 text-left shadow group-hover:block group-focus-within:block">
                             <li><a href="vr-game.html" aria-current="page"
-                                    class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Escape the House</a></li>
+                                    class="block px-3 py-2 rounded-lg font-bold text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Escape the House</a></li>
                             <li><a href="reanimation-game.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Save a Life</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Save a Life</a></li>
                             <li><a href="webwiz.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">WebWiz</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">WebWiz</a></li>
                             <li><a href="clean-the-island.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Clean the Island</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Clean the Island</a></li>
                             <li><a href="project5.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project 5</a></li>
                             <li><a href="project6.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project 6</a></li>
                         </ul>
                     </li>
                     <li>
                         <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                             Contact
                         </a>
                     </li>
@@ -79,24 +91,24 @@
             <main id="inhoud" class="md:col-span-2">
 
                 <section>
-                    <h1 class="text-2xl font-bold mb-4 text-gray-800">
+                    <h1 class="text-2xl font-bold mb-4 text-hoofd dark:text-purple-300">
                         Escape the House
                     </h1>
 
                     <section aria-labelledby="slideshow-titel" class="mt-6">
-                        <h2 id="slideshow-titel" class="text-xl font-bold text-gray-800">
+                        <h2 id="slideshow-titel" class="text-xl font-bold text-hoofd dark:text-purple-300">
                             Zo ziet het spel eruit
                         </h2>
 
                         <div id="slideshow"
-                            class="mt-4 flex w-full overflow-x-auto snap-x snap-mandatory scroll-smooth motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                            tabindex="0" role="region" aria-label="Beelden uit VR-horror-game">
+                            class="mt-4 flex w-full overflow-x-auto snap-x snap-mandatory scroll-smooth motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"
+                            tabindex="0" role="region" aria-label="Beelden uit Escape the House">
 
                             <figure id="dia-1" class="w-full shrink-0 snap-center">
                                 <img src="images/in-game-vr-game.webp" alt="Twee VR-handen boven een tafel in een donkere kamer" width="1200" height="675"
                                     class="aspect-video w-full object-cover">
 
-                                <figcaption class="p-3 text-sm text-gray-700">
+                                <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">
                                     Dia 1 van 5: De VR-handen van de speler in de eerste kamer
                                 </figcaption>
                             </figure>
@@ -106,7 +118,7 @@
                                     alt="Keuken scene van spel" width="1200" height="675"
                                     class="aspect-video w-full object-cover" loading="lazy">
 
-                                <figcaption class="p-3 text-sm text-gray-700">
+                                <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">
                                     Dia 2 van 5: Keuken scene 
                                 </figcaption>
                             </figure>
@@ -115,7 +127,7 @@
                                 <img src="images/vr-game-living-room.webp" alt="Woonkamer scene" width="1200" height="675"
                                     class="aspect-video w-full object-cover" loading="lazy">
 
-                                <figcaption class="p-3 text-sm text-gray-700">
+                                <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">
                                     Dia 3 van 5: Woonkamer scene 
                                 </figcaption>
                             </figure>
@@ -124,7 +136,7 @@
                                 <img src="images/vr-game-bedroom.webp" alt="Slaapkamer scene" width="1200" height="675"
                                     class="aspect-video w-full object-cover" loading="lazy">
 
-                                <figcaption class="p-3 text-sm text-gray-700">
+                                <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">
                                     Dia 4 van 5: Slaapkamer scene
                                 </figcaption>
                             </figure>
@@ -134,7 +146,7 @@
                                 <img src="images/vr-game-hallway.webp" alt="Gang scene" width="1200" height="675"
                                     class="aspect-video w-full object-cover" loading="lazy">
 
-                                <figcaption class="p-3 text-sm text-gray-700">
+                                <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">
                                     Dia 5 van 5: De gang van het spel
                                 </figcaption>
                             </figure>
@@ -143,17 +155,17 @@
 
                         <div class="mt-3 flex justify-center gap-2">
                             <button type="button" data-richting="-1"
-    class="rounded-lg border border-hoofd bg-white px-4 py-2 text-hoofd hover:bg-hoofd hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-not-allowed disabled:border-gray-300 disabled:bg-gray-300 disabled:text-gray-600">
+    class="rounded-lg border border-hoofd dark:border-blue-300 bg-white dark:bg-gray-800 px-4 py-2 text-hoofd dark:text-blue-300 hover:bg-hoofd hover:text-white dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300 disabled:cursor-not-allowed disabled:border-gray-300 disabled:bg-gray-300 disabled:text-gray-600 dark:disabled:border-gray-700 dark:disabled:bg-gray-700 dark:disabled:text-gray-400">
     Vorige
 </button>
 
 <button type="button" data-richting="1"
-    class="rounded-lg border border-hoofd bg-white px-4 py-2 text-hoofd hover:bg-hoofd hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-not-allowed disabled:border-gray-300 disabled:bg-gray-300 disabled:text-gray-600">
+    class="rounded-lg border border-hoofd dark:border-blue-300 bg-white dark:bg-gray-800 px-4 py-2 text-hoofd dark:text-blue-300 hover:bg-hoofd hover:text-white dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300 disabled:cursor-not-allowed disabled:border-gray-300 disabled:bg-gray-300 disabled:text-gray-600 dark:disabled:border-gray-700 dark:disabled:bg-gray-700 dark:disabled:text-gray-400">
     Volgende
 </button>
                         </div>
                     </section>
-<h2 class="text-xl font-bold mb-4 text-gray-800 mt-6">Ontsnap voor de tijd om is</h2>
+<h2 class="text-xl font-bold mb-4 text-hoofd dark:text-purple-300 mt-6">Ontsnap voor de tijd om is</h2>
 
 <p class="leading-relaxed mb-4">
     Je wordt wakker in een hightech huis. Nog voor je kan rondkijken, hoor je een stem:
@@ -161,59 +173,59 @@
 </p>
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-    <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
-        <h3 class="font-bold text-gray-800 mb-2">1. Zoek</h3>
-        <p class="text-gray-700">In elke kamer liggen voorwerpen verstopt.</p>
+    <article class="bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm p-4">
+        <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">1. Zoek</h3>
+        <p class="text-gray-700 dark:text-gray-300">In elke kamer liggen voorwerpen verstopt.</p>
     </article>
 
-    <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
-        <h3 class="font-bold text-gray-800 mb-2">2. Breng terug</h3>
-        <p class="text-gray-700">Leg ze in de kamer waar je begon. Met de juiste voorwerpen gaat de volgende deur open.</p>
+    <article class="bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm p-4">
+        <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">2. Breng terug</h3>
+        <p class="text-gray-700 dark:text-gray-300">Leg ze in de kamer waar je begon. Met de juiste voorwerpen gaat de volgende deur open.</p>
     </article>
 
-    <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
-        <h3 class="font-bold text-gray-800 mb-2">3. Schrik</h3>
-        <p class="text-gray-700">Het huis werkt niet mee: plots een geluid achter je, of iets dat tevoorschijn springt.</p>
+    <article class="bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm p-4">
+        <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">3. Schrik</h3>
+        <p class="text-gray-700 dark:text-gray-300">Het huis werkt niet mee: plots een geluid achter je, of iets dat tevoorschijn springt.</p>
     </article>
 
-    <article class="bg-vlak border border-gray-200 rounded-lg shadow-sm p-4">
-        <h3 class="font-bold text-gray-800 mb-2">4. Ontsnap</h3>
-        <p class="text-gray-700">Na vier kamers sleep je het laatste voorwerp naar de voordeur, voor de timer op nul staat.</p>
+    <article class="bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm p-4">
+        <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">4. Ontsnap</h3>
+        <p class="text-gray-700 dark:text-gray-300">Na vier kamers sleep je het laatste voorwerp naar de voordeur, voor de timer op nul staat.</p>
     </article>
 </div>
                 </section>
 
             </main>
             <aside>
-                <h2 class="text-xl font-bold mb-4 text-gray-800">
+                <h2 class="text-xl font-bold mb-4 text-hoofd dark:text-purple-300">
                     Informatie
                 </h2>
 
                 <div class="mb-6">
-                    <h3 class="font-bold mb-2 text-gray-800">Jaar</h3>
-                    <p class="text-gray-700">2025</p>
+                    <h3 class="font-bold mb-2 text-gray-800 dark:text-gray-100">Jaar</h3>
+                    <p class="text-gray-700 dark:text-gray-300">2025</p>
                 </div>
 
                 <div class="mb-6">
-                    <h3 class="font-bold mb-2 text-gray-800">Project</h3>
-                    <p class="text-gray-700">
+                    <h3 class="font-bold mb-2 text-gray-800 dark:text-gray-100">Project</h3>
+                    <p class="text-gray-700 dark:text-gray-300">
                         Horrorspel in Virtual Reality
                     </p>
                 </div>
 
                 <div class="mb-6">
-                    <h3 class="font-bold mb-2 text-gray-800">Functie</h3>
-                    <p class="text-gray-700">
+                    <h3 class="font-bold mb-2 text-gray-800 dark:text-gray-100">Functie</h3>
+                    <p class="text-gray-700 dark:text-gray-300">
                         Game developer 
                     </p>
                 </div>
 
                 <div class="mb-6">
-                    <h3 class="font-bold mb-2 text-gray-800">
+                    <h3 class="font-bold mb-2 text-gray-800 dark:text-gray-100">
                         Technologieën
                     </h3>
 
-                    <ul class="list-disc pl-5 text-gray-700 space-y-2">
+                    <ul class="list-disc pl-5 text-gray-700 dark:text-gray-300 space-y-2">
                         <li>Unity</li>
                         <li>C#</li>
                         <li>Blender</li>

@@ -6,4 +6,12 @@
     --color-donker: #372E40;
     --color-vlak: #F3F1FF;
     --color-vlak-donker: #E5E1FF;
+    --color-pagina: #E8E5FF;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+    html { color-scheme: light; }
+    html.dark { color-scheme: dark; }
 }

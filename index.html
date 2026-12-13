@@ -9,20 +9,26 @@
         content="Portfolio van Dries Van Eynde, student systeem- en netwerkbeheer. Bekijk mijn projecten en vaardigheden.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#3026C1" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#372E40" media="(prefers-color-scheme: dark)">
     <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 
-<body><a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
+<body class="bg-pagina text-donker dark:text-gray-100 dark:bg-gray-900"><a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
     <div class="max-w-7xl mx-auto px-4">
         <header class="flex flex-wrap items-center justify-between gap-4 py-4">
-            <img src="images/logo.webp" alt="Mijn logo" width="80" height="80">
+            <a href="index.html" class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"><img src="images/logo.webp" alt="Mijn logo" width="80" height="80" class="rounded-lg dark:bg-vlak-donker"></a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
 
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
+                class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-700 px-3 py-2 peer-focus-visible:outline-2 md:hidden">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14" fill="none" stroke="currentColor"
-                    stroke-width="2" class="h-3.5 w-6 text-hoofd" aria-hidden="true">
+                    stroke-width="2" class="h-3.5 w-6 text-hoofd dark:text-blue-300" aria-hidden="true">
                     <path d="M0 1h24M0 7h24M0 13h24" />
                 </svg>
                 <span class="sr-only">Open navigatiemenu</span>
@@ -30,37 +36,43 @@
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul
-                    class="flex flex-col text-right ml-auto max-w-64 rounded-lg border border-gray-200 bg-vlak p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+                    class="flex flex-col text-right ml-auto w-64 rounded-lg border border-gray-200 dark:border-gray-700 bg-vlak dark:bg-gray-800 p-3 shadow-lg md:flex-row md:gap-2 md:ml-0 md:w-auto md:rounded-none md:border-0 md:bg-transparent dark:md:bg-transparent md:p-0 md:shadow-none">
+                    <li>
+                        <button type="button" id="modus-knop"
+                            class="px-3 py-2 rounded-lg border border-gray-300 dark:border-gray-700 text-donker dark:text-gray-100 cursor-pointer hover:bg-accent hover:text-white dark:hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                            Donkere modus
+                        </button>
+                    </li>
                     <li>
                         <a href="index.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg font-bold text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="block px-3 py-2 rounded-lg font-bold text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                             Home
                         </a>
                     </li>
                     <li class="group relative">
                         <a href="portfolio.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                             Portfolio
                         </a>
                         <ul
-                            class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 bg-white p-2 text-left shadow group-hover:block group-focus-within:block">
+                            class="absolute left-0 top-full z-10 hidden min-w-44 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 text-left shadow group-hover:block group-focus-within:block">
                             <li><a href="vr-game.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Escape the House</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Escape the House</a></li>
                             <li><a href="reanimation-game.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Save a Life</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Save a Life</a></li>
                             <li><a href="webwiz.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">WebWiz</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">WebWiz</a></li>
                             <li><a href="clean-the-island.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Clean the Island</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Clean the Island</a></li>
                             <li><a href="project5.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project 5</a></li>
                             <li><a href="project6.html"
-                                    class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                                    class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project 6</a></li>
                         </ul>
                     </li>
                     <li>
                         <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-donker hover:bg-accent hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="block px-3 py-2 rounded-lg text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white active:bg-accent active:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                             Contact
                         </a>
                     </li>
@@ -70,83 +82,92 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <main id="inhoud" class="md:col-span-2">
                 <section>
-                    <h1 class="text-2xl font-bold mb-4 text-gray-800">
-                        Dries Van Eynde - Systeem- en Netwerkbeheer
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                        <img src="images/servers-illustratie.webp"
+                            alt="Illustratie van iemand die een kabel aansluit op een serverrack"
+                            width="1200" height="675" class="aspect-video w-full object-cover rounded-lg">
+                        <img src="images/cybersecurity-illustratie.webp"
+                            alt="Illustratie van iemand met een kap aan een laptop, met code op het scherm en sloten errond"
+                            width="1200" height="675" class="aspect-video w-full object-cover rounded-lg">
+                    </div>
+
+                    <h1 class="text-2xl font-bold mb-4 text-hoofd dark:text-purple-300">
+                        Dries Van Eynde - Student - Systeem- en Netwerkbeheer
                     </h1>
 
-                    <p class="text-gray-800 leading-relaxed mb-4">
-                        Mijn naam is Dries en ik studeer Graduaat Systeem- en Netwerkbeheer
-                        aan AP Hogeschool Antwerpen. Mijn interesse in IT en technologie is
-                        doorheen de jaren steeds verder gegroeid.
+                    <p class="text-gray-800 dark:text-gray-100 leading-relaxed mb-4">
+                        Welkom op mijn portfolio. Ik studeer aan AP Hogeschool Antwerpen. Voordien volgde ik
+                        Creative Media and Game Technologies, waar ik in teamverband applicaties ontwikkelde
+                        in Unity, C# en Blender, zoals Escape the House, Save a Life en Clean the Island.
                     </p>
 
-                    <p class="text-gray-800 leading-relaxed mb-4">
-                        Na mijn eerdere studies in Creative Media and Game Technologies
-                        heb ik besloten om mij verder te verdiepen in de technische kant
-                        van IT. Vooral de werking van computers en de technologie achter
-                        netwerken spreken mij aan.
+                    <p class="text-gray-800 dark:text-gray-100 leading-relaxed mb-4">
+                        In mijn huidige opleiding verdiep ik mij in hardware, netwerken, Windows Server en Linux.
+                        Voor het project WebWiz werkte ik het bekabelingsplan van een kantooromgeving uit in
+                        Cisco Packet Tracer en stelde ik een volledig patchplan op in Microsoft Excel. Daarbij
+                        stond nauwkeurige documentatie centraal: elke aansluiting is terug te vinden, van
+                        werkplek tot switchpoort.
                     </p>
 
-                    <p class="text-gray-800 leading-relaxed mb-4">
-                        Ik ben vooral geïnteresseerd in computers, hardware, netwerken en servers.
-                        Ik vind het boeiend om te ontdekken hoe verschillende systemen samenwerken
-                        en hoe technische problemen opgelost kunnen worden.
+                    <p class="text-gray-800 dark:text-gray-100 leading-relaxed mb-4">
+                        Deze website ontwikkelde ik zelf met HTML, Tailwind CSS en JavaScript. Ze is responsief,
+                        toegankelijk met het toetsenbord en beschikbaar in een lichte en een donkere weergave.
                     </p>
 
-                    <p class="text-gray-800 leading-relaxed mb-4">
-                        In mijn vrije tijd ben ik graag bezig met technologie en computers.
-                        Daarnaast hou ik van sport, waaronder voetbal en kickboksen.
-                        Ik vind het belangrijk om mezelf te blijven uitdagen en nieuwe dingen bij te leren.
+                    <p class="text-gray-800 dark:text-gray-100 leading-relaxed mb-4">
+                        Ik werk gestructureerd en zoek bij een probleem naar de oorzaak in plaats van naar een
+                        tijdelijke oplossing. Nieuwe technologie maak ik mij snel eigen, en ik hecht belang aan
+                        duidelijke communicatie met collega's en opdrachtgevers. Naast mijn studie ben ik actief
+                        in voetbal en kickboksen, twee sporten die discipline en doorzetting vragen.
                     </p>
-
-                    <p class="text-gray-800 leading-relaxed mb-4">
-                        Tijdens mijn opleiding wil ik mijn technische kennis verder uitbreiden
-                        en zoveel mogelijk praktijkervaring opdoen. Vooral de praktische labo's
-                        geven mij de kans om de theorie toe te passen en nieuwe vaardigheden te ontwikkelen.
-                        Op langere termijn wil ik mij graag verder verdiepen in Cybersecurity
-                        en mijn weg vinden binnen de IT-sector.
+                    <p class="text-gray-800 dark:text-gray-100 leading-relaxed mb-4">
+                        Mijn doel is om na mijn opleiding aan de slag te gaan in systeem- en netwerkbeheer.
+                        Daarnaast wil ik mij graag verdiepen in cybersecurity en de beveiliging van netwerken
+                        en systemen. Een infrastructuur opzetten is één stap, ze beschermen tegen misbruik en
+                        aanvallen is de volgende. Ik sta open voor een stage of een opdracht waarin ik mijn
+                        kennis in de praktijk kan toepassen. Meer informatie over mijn werk vindt u bij mijn
+                        projecten. Voor vragen kunt u mij bereiken via de contactpagina.
                     </p>
                 </section>
 
                 <section>
-                    <h2 class="text-xl font-bold mb-4 text-gray-800">Recente projecten</h2>
+                    <h2 class="text-xl font-bold mb-4 text-hoofd dark:text-purple-300">Recente projecten</h2>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 
                         <article
-                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm">
-                            <a href="vr-game.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="relative flex flex-row sm:flex-col bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm hover:-top-1 hover:shadow-lg">
+                            <a href="vr-game.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                                 <img src="images/in-game-vr-game.webp" alt="Twee VR-handen boven een tafel in een donkere kamer" width="200"
                                     height="120" class="w-full aspect-video object-cover">
                                 <div class="p-4">
-                                    <h3 class="font-bold text-gray-800 mb-2">Escape the House</h3>
-                                    <p>Ontwikkeling van een horrorervaring in virtual reality (VR), ontworpen voor
-                                        gebruik
-                                        met een VR-headset.</p>
+                                    <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">Escape the House</h3>
+                                    <p>Een horrorspel in Virtual Reality waarin je op tijd uit een huis ontsnapt.</p>
                                 </div>
                             </a>
                         </article>
 
                         <article
-                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm">
-                            <a href="reanimation-game.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="relative flex flex-row sm:flex-col bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm hover:-top-1 hover:shadow-lg">
+                            <a href="reanimation-game.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                                 <img src="images/ambulance-model.webp" alt="Ambulancemodel voor het reanimatiespel" width="200"
                                     height="120" class="w-full aspect-video object-cover">
                                 <div class="p-4">
-                                    <h3 class="font-bold text-gray-800 mb-2">Save a Life</h3>
-                                    <p>Ontwikkeling van een eigen game en creatie van een 3D-model van een ambulance.
+                                    <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">Save a Life</h3>
+                                    <p>Een spel in Virtual Reality waarin je als dokter een voetballer moet reanimeren.
                                     </p>
                                 </div>
                             </a>
                         </article>
 
                         <article
-                            class="flex flex-row sm:flex-col bg-vlak border border-gray-200 rounded-lg shadow-sm">
-                            <a href="webwiz.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="relative flex flex-row sm:flex-col bg-vlak dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm hover:-top-1 hover:shadow-lg">
+                            <a href="webwiz.html" class="block flex-1 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                                 <img src="images/webwiz.webp" alt="Bekabelingsplan van WebWiz" width="200" height="120"
                                     class="w-full aspect-video object-cover">
                                 <div class="p-4">
-                                    <h3 class="font-bold text-gray-800 mb-2">WebWiz</h3>
-                                    <p>Uitwerking van een bekabelingsplan en patchplan voor een netwerk.</p>
+                                    <h3 class="font-bold text-gray-800 dark:text-gray-100 mb-2">WebWiz</h3>
+                                    <p>Een bekabelingsplan en patchplan voor het netwerk van een nieuw kantoor.</p>
                                 </div>
                             </a>
                         </article>
@@ -154,55 +175,59 @@
                 </section>
 
             </main>
-            <aside>
+            <aside class="text-center">
                 <img src="images/foto-dries.webp" alt="Profielfoto van Dries Van Eynde" width="600" height="800"
-    class="size-40 rounded-full border-4 border-hoofd object-cover mx-auto mb-4">
+    class="size-40 rounded-full border-4 border-hoofd dark:border-blue-300 object-cover mx-auto mb-4">
 
-                <h2 class="text-xl font-bold mb-4 text-gray-800">
+                <h2 class="text-xl font-bold mb-4 text-hoofd dark:text-purple-300">
                     Dries Van Eynde
                 </h2>
 
-                <h3 class="font-bold mb-2 text-gray-800">
+                <h3 class="font-bold mb-2 text-gray-800 dark:text-gray-100">
                     Informatie over mij
                 </h3>
 
-                <p class="text-gray-800 leading-relaxed mb-4">
+                <p class="text-gray-800 dark:text-gray-100 leading-relaxed mb-4">
                     Ik ben student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen met een grote interesse in
                     computers, netwerken en servers. Ik hou ervan om technische problemen op te lossen en mijn kennis
                     binnen de IT-sector verder uit te breiden. Op termijn wil ik me verder specialiseren in
                     cybersecurity en aan de slag gaan als cybersecurityprofessional.
                 </p>
 
-                <div class="flex flex-wrap gap-2 mb-4">
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                <div class="flex flex-wrap justify-center gap-2 mb-4">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
                         HTML &amp; CSS
                     </span>
 
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
                         Netwerken
                     </span>
 
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
                         Windows Server
                     </span>
 
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
                         Linux
                     </span>
 
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
                         Hardware
                     </span>
 
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
                         Blender
                     </span>
-                    <span class="border border-hoofd rounded-lg p-4 text-base font-semibold text-hoofd">
+                    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
         Unity
     </span>
+
+    <span class="border border-hoofd dark:border-blue-300 rounded-lg px-4 py-2 text-base font-semibold text-hoofd dark:text-blue-300">
+                        Adobe Photoshop
+                    </span>
                 </div>
                 <a href="contact.html"
-                    class="inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-donker hover:bg-accent hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    class="inline-flex items-center rounded-lg border border-gray-300 dark:border-gray-700 px-4 py-2 text-donker dark:text-gray-100 hover:bg-accent hover:text-white dark:hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                     Contacteer mij
                 </a>
             </aside>
