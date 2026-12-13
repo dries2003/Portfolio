@@ -1,9 +1,7 @@
-// de drie onderdelen van de pagina die het script nodig heeft
 const melding = document.getElementById("melding");
 const lijst = document.getElementById("lijst");
 const sjabloon = document.getElementById("sjabloon");
 
-// haal het bestand met de projecten op
 fetch("json/projecten.json")
     .then(response => {
         // gelukt: zet de tekst om naar een lijst. Niet gelukt: ga naar .catch
@@ -19,7 +17,6 @@ fetch("json/projecten.json")
             melding.textContent = "Er zijn nog geen projecten. Kom later nog eens terug.";
             return;
         }
-        // de melding "Projecten laden…" mag weg
         melding.textContent = "";
         // maak voor elk project een kaartje
         for (const project of projecten) {
@@ -34,7 +31,6 @@ fetch("json/projecten.json")
             const link = kaartje.querySelector('[data-veld="link"]');
             link.href = project.link;
             link.textContent = "Meer over " + project.titel;
-            // zet het kaartje op de pagina
             lijst.append(kaartje);
         }
     })
